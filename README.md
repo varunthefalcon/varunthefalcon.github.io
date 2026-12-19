@@ -1,19 +1,14 @@
-# My Portfolio & Side Projects #
+# varunthefalcon.github.io
 
-[![Build Status](https://travis-ci.org/varunthefalcon/varunthefalcon.github.io.svg?branch=master)](https://travis-ci.org/varunthefalcon/varunthefalcon.github.io)
+My 2018 portfolio, built with React and [Vite](https://vite.dev) and served by GitHub Pages from the `gh-pages` branch.
 
-## STACK ##
+## Scripts
 
-* ReactJs / Redux
-* PHP / MySql
+- `npm run dev`: runs the site at http://localhost:5173 with hot reload.
+- `npm run build`: builds the site into `build/`.
+- `npm run preview`: serves the built site locally.
+- `npm run deploy`: builds and publishes `build/` to the `gh-pages` branch.
 
-## Usage ##
-
-* [Homepage](http://varun-thefalcon.github.io/)  -  Portfolio
-* [/sambar](http://varun-thefalcon.github.io/sambar)   -  ToDo-list 
-* [/nuggets](http://varun-thefalcon.github.io/nuggets)  -  Recipe Finder
-* [/choco](http://varun-thefalcon.github.io/choco)    -  Expense Manager
-
-(currently having troubles with React-Router and gh-pages for extended prijects. Refer commit c7d83c9084565755397009471dbd6593bc5d326b)
+Needs Node 20.19 or later.
 
 ##### I code for fun, pardon my professionalism in this repo... #####  :blush:

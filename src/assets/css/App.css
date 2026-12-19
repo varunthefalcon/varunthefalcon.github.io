@@ -197,3 +197,9 @@
 	  box-shadow: 0 20px 20px -20px #333;
 	margin: -50px auto 10px; 
   }
+/* Page-wide rules that used to come from the retired /nuggets demo's
+   stylesheet. They applied to every page, so they stay to keep the look. */
+body {
+  text-align: center;
+  padding: 5px;
+}
